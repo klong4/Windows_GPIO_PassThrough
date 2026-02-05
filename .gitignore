@@ -1,0 +1,22 @@
+# ESP32 / PlatformIO
+ESP32_Firmware/.pio/
+ESP32_Firmware/.vscode/
+ESP32_Firmware/lib/
+ESP32_Firmware/include/
+
+# .NET
+GUI/**/bin/
+GUI/**/obj/
+GUI/**/.vs/
+GUI/**/*.user
+
+# Visual Studio
+*.suo
+*.sdf
+*.opensdf
+*.vc.db
+*.vc.opendb
+
+# OS files
+.DS_Store
+Thumbs.db
